@@ -1,0 +1,753 @@
+# Translation of Themes - Restaurante in French (France)
+# This file is distributed under the same license as the Themes - Restaurante package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-09-26 13:29:25+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr\n"
+"Project-Id-Version: Themes - Restaurante\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Restaurante is a lightweight responsive bootstrap theme for restaurants, barbecues, grill houses, italian restaurants, fast food, pizzerias and more. Features include option to upload your own favicon, customizable background, header & shortcodes. Last but not least it implements microdata, opengraph & twitter cards in order to have the best visibility on search engines and social media."
+msgstr "Restaurante est un thème Bootstrap léger et responsive pour les restaurants, barbecues, grillades, restaurants italiens, établissements de restauration rapide, pizzerias et plus encore. Parmi ses fonctionnalités : possibilité de téléverser votre propre favicon, arrière-plan personnalisable, entête et codes courts. Enfin, il intègre les microdonnées, Open Graph et les cartes Twitter afin d’offrir la meilleure visibilité possible sur les moteurs de recherche et les réseaux sociaux."
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Restaurante"
+msgstr "Restaurante"
+
+#: functions.php:310
+msgid "<cite class=\"fn\">%s</cite> <span class=\"says\">"
+msgstr "<cite class=\"fn\">%s</cite> <span class=\"says\">"
+
+#: functions.php:310
+msgid "says:"
+msgstr "a écrit :"
+
+#: framework/libs/class-tgm-plugin-activation.php:3045
+msgid "The following plugins were activated successfully:"
+msgstr "Les extensions suivantes ont bien été activées :"
+
+#: 404.php:10
+msgid "Well, this page does not exist. Maybe search something else?"
+msgstr "Cette page n’existe pas. Essayez peut-être d’effectuer une autre recherche."
+
+#. translators: %2$s: plugin name in screen reader markup
+#: framework/libs/class-tgm-plugin-activation.php:2707
+msgid "Activate %2$s"
+msgstr "Activer %2$s"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: framework/libs/class-tgm-plugin-activation.php:2701
+msgid "Update %2$s"
+msgstr "Mettre à jour %2$s"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: framework/libs/class-tgm-plugin-activation.php:2696
+msgid "Install %2$s"
+msgstr "Installer %2$s"
+
+#: framework/libs/class-tgm-plugin-activation.php:2626
+msgid "No plugins to install, update or activate."
+msgstr "Aucune extension à installer, mettre à jour ou activer."
+
+#. translators: 1: install status, 2: update status
+#: framework/libs/class-tgm-plugin-activation.php:2435
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#. translators: %s: version number
+#: framework/libs/class-tgm-plugin-activation.php:2075
+msgid "TGMPA v%s"
+msgstr "TGMPA v%s"
+
+#: framework/libs/class-tgm-plugin-activation.php:403
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr "Une ou plusieurs extensions nécessaires ou recommandées doivent être installées, mises à jour ou activées."
+
+#. translators: %s: plugin name.
+#: framework/libs/class-tgm-plugin-activation.php:339
+msgid "Updating Plugin: %s"
+msgstr "Mise à jour de l’extension : %s"
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: framework/libs/class-tgm-plugin-activation.php:3591
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr "Mise à jour de l’extension %1$s (%2$d/%3$d)"
+
+#: framework/libs/class-tgm-plugin-activation.php:3027
+msgid "No plugins are available to be activated at this time."
+msgstr "Aucune extension n’est disponible pour être activée pour le moment."
+
+#: framework/libs/class-tgm-plugin-activation.php:3001
+msgid "No plugins were selected to be activated. No action taken."
+msgstr "Aucune extension n’a été sélectionnée pour être activée. Aucune action n’a été effectuée."
+
+#: framework/libs/class-tgm-plugin-activation.php:2895
+msgid "No plugins are available to be updated at this time."
+msgstr "Aucune extension n’est disponible pour être mise à jour pour le moment."
+
+#: framework/libs/class-tgm-plugin-activation.php:2893
+msgid "No plugins are available to be installed at this time."
+msgstr "Aucune extension n’est disponible pour être installée pour le moment."
+
+#: framework/libs/class-tgm-plugin-activation.php:2852
+msgid "No plugins were selected to be updated. No action taken."
+msgstr "Aucune extension n’a été sélectionnée pour être mise à jour. Aucune action n’a été effectuée."
+
+#: framework/libs/class-tgm-plugin-activation.php:2850
+msgid "No plugins were selected to be installed. No action taken."
+msgstr "Aucune extension n’a été sélectionnée pour être installée. Aucune action n’a été effectuée."
+
+#: framework/libs/class-tgm-plugin-activation.php:2816
+msgid "Update"
+msgstr "Mettre à jour"
+
+#: framework/libs/class-tgm-plugin-activation.php:2777
+msgid "Upgrade message from the plugin author:"
+msgstr "Message de mise à niveau de l’auteur ou de l’autrice de l’extension :"
+
+#: framework/libs/class-tgm-plugin-activation.php:2646
+msgid "Version"
+msgstr "Version"
+
+#: framework/libs/class-tgm-plugin-activation.php:2603
+msgid "Available version:"
+msgstr "Version disponible :"
+
+#: framework/libs/class-tgm-plugin-activation.php:2591
+msgid "Minimum required version:"
+msgstr "Version minimale nécessaire :"
+
+#: framework/libs/class-tgm-plugin-activation.php:2583
+msgid "Installed version:"
+msgstr "Version installée :"
+
+#: framework/libs/class-tgm-plugin-activation.php:2575
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr "inconnue"
+
+#. translators: 1: number of plugins.
+#: framework/libs/class-tgm-plugin-activation.php:2493
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] "À activer <span class=\"count\">(%s)</span>"
+msgstr[1] "À activer <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: framework/libs/class-tgm-plugin-activation.php:2489
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] "Mise à jour disponible <span class=\"count\">(%s)</span>"
+msgstr[1] "Mises à jour disponibles <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: framework/libs/class-tgm-plugin-activation.php:2485
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] "À installer <span class=\"count\">(%s)</span>"
+msgstr[1] "À installer <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: framework/libs/class-tgm-plugin-activation.php:2481
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] "Tous <span class=\"count\">(%s)</span>"
+msgstr[1] "Tous <span class=\"count\">(%s)</span>"
+
+#: framework/libs/class-tgm-plugin-activation.php:2426
+msgid "Update recommended"
+msgstr "Mise à jour recommandée"
+
+#: framework/libs/class-tgm-plugin-activation.php:2423
+msgid "Requires Update"
+msgstr "Mise à jour nécessaire"
+
+#: framework/libs/class-tgm-plugin-activation.php:2420
+msgid "Required Update not Available"
+msgstr "Mise à jour nécessaire non disponible"
+
+#: framework/libs/class-tgm-plugin-activation.php:2414
+msgid "Active"
+msgstr "Active"
+
+#: framework/libs/class-tgm-plugin-activation.php:2388
+msgid "External Source"
+msgstr "Source externe"
+
+#: framework/libs/class-tgm-plugin-activation.php:1214
+#: framework/libs/class-tgm-plugin-activation.php:3041
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr "et"
+
+#: framework/libs/class-tgm-plugin-activation.php:1030
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr "Le paquet distant de l’extension contient plusieurs fichiers, mais ceux-ci ne sont pas regroupés dans un dossier."
+
+#: framework/libs/class-tgm-plugin-activation.php:1027
+#: framework/libs/class-tgm-plugin-activation.php:1030
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr "Veuillez contacter le fournisseur de l’extension et lui demander de préparer son extension conformément aux recommandations de WordPress."
+
+#: framework/libs/class-tgm-plugin-activation.php:1027
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr "Le paquet distant de l’extension ne contient pas de dossier portant le slug souhaité et le renommage n’a pas fonctionné."
+
+#: framework/libs/class-tgm-plugin-activation.php:725
+msgid "Set the parent_slug config variable instead."
+msgstr "Définissez plutôt la variable de configuration parent_slug."
+
+#: framework/libs/class-tgm-plugin-activation.php:608
+msgid "Update Required"
+msgstr "Mise à jour nécessaire"
+
+#: framework/libs/class-tgm-plugin-activation.php:607
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr "Cette extension doit être mise à jour pour être compatible avec votre thème."
+
+#: framework/ketchup-functions.php:157
+#: framework/libs/class-tgm-plugin-activation.php:404
+msgid "Please contact the administrator of this site for help."
+msgstr "Veuillez contacter l’administrateur ou l’administratrice de ce site pour obtenir de l’aide."
+
+#. translators: 1: plugin name.
+#: framework/ketchup-functions.php:155
+#: framework/libs/class-tgm-plugin-activation.php:399
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr "Extension non activée. Une version plus récente de %s est nécessaire pour ce thème. Veuillez mettre à jour l’extension."
+
+#. translators: 1: plugin name.
+#: framework/ketchup-functions.php:154
+#: framework/libs/class-tgm-plugin-activation.php:397
+msgid "No action taken. Plugin %1$s was already active."
+msgstr "Aucune action n’a été effectuée. L’extension %1$s était déjà active."
+
+#: framework/ketchup-functions.php:141
+#: framework/libs/class-tgm-plugin-activation.php:382
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] "Commencer la mise à jour de l’extension"
+msgstr[1] "Commencer la mise à jour des extensions"
+
+#: framework/ketchup-functions.php:131
+msgid "Sorry, but you do not have the correct permissions to activate the %1$s plugin."
+msgid_plural "Sorry, but you do not have the correct permissions to activate the %1$s plugins."
+msgstr[0] "Désolé, mais vous n’avez pas les droits nécessaires pour activer l’extension %1$s."
+msgstr[1] "Désolé, mais vous n’avez pas les droits nécessaires pour activer les extensions %1$s."
+
+#: framework/ketchup-functions.php:116
+msgid "Sorry, but you do not have the correct permissions to update the %1$s plugin."
+msgid_plural "Sorry, but you do not have the correct permissions to update the %1$s plugins."
+msgstr[0] "Désolé, mais vous n’avez pas les droits nécessaires pour mettre à jour l’extension %1$s."
+msgstr[1] "Désolé, mais vous n’avez pas les droits nécessaires pour mettre à jour les extensions %1$s."
+
+#. translators: 1: plugin name(s).
+#: framework/ketchup-functions.php:111
+#: framework/libs/class-tgm-plugin-activation.php:359
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] "Une mise à jour est disponible pour : %1$s."
+msgstr[1] "Des mises à jour sont disponibles pour les extensions suivantes : %1$s."
+
+#: framework/ketchup-functions.php:101
+msgid "Sorry, but you do not have the correct permissions to install the %1$s plugin."
+msgid_plural "Sorry, but you do not have the correct permissions to install the %1$s plugins."
+msgstr[0] "Désolé, mais vous n’avez pas les droits nécessaires pour installer l’extension %1$s."
+msgstr[1] "Désolé, mais vous n’avez pas les droits nécessaires pour installer les extensions %1$s."
+
+#. Template Name of the theme
+msgid "Presentation"
+msgstr "Présentation"
+
+#. Template Name of the theme
+msgid "Full Width"
+msgstr "Pleine largeur"
+
+#: tag.php:7 tag.php:8
+msgid "You are viewing posts tagged with: "
+msgstr "Vous consultez les publications portant l’étiquette : "
+
+#: searchform.php:4
+msgid "Search"
+msgstr "Rechercher"
+
+#: search.php:7 search.php:9
+msgid "Search results for the term: %s"
+msgstr "Résultats de recherche pour le terme : %s"
+
+#: functions.php:359
+msgid "Premium Demo"
+msgstr "Démo premium"
+
+#: functions.php:358
+msgid "- OR CHECK -"
+msgstr "- OU CONSULTEZ -"
+
+#: functions.php:357
+msgid "Features Marked As Pro, Are Available In The Premium Version Only!!!"
+msgstr "Les fonctionnalités marquées comme Pro sont uniquement disponibles dans la version premium !!!"
+
+#: functions.php:356
+msgid "Upgrade To Premium"
+msgstr "Passer à la version Premium"
+
+#: functions.php:320
+msgid "Your comment is awaiting moderation."
+msgstr "Votre commentaire est en attente de modération."
+
+#: functions.php:314
+msgid "(Edit)"
+msgstr "(Modifier)"
+
+#: functions.php:314
+msgid "%1$s at %2$s"
+msgstr "%1$s à %2$s"
+
+#: functions.php:278
+msgid "This is the sidebar in the footer, the second on the left"
+msgstr "Il s’agit de la colonne latérale du pied de page, la deuxième en partant de la gauche."
+
+#: functions.php:276
+msgid "Footer Sidebar 2"
+msgstr "Colonne latérale 2 du pied de page"
+
+#: functions.php:268
+msgid "This is the sidebar in the footer, on the left"
+msgstr "Il s’agit de la colonne latérale du pied de page, à gauche."
+
+#: functions.php:266
+msgid "Footer Sidebar 1"
+msgstr "Colonne latérale 1 du pied de page"
+
+#: functions.php:255
+msgid ""
+"This is the main sidebar.It is in every page - post and\n"
+"        in the blog page. However you can override this setting from within each post."
+msgstr "Il s’agit de la colonne latérale principale. Elle apparaît sur chaque page, publication et sur la page du blog. Vous pouvez toutefois remplacer ce réglage depuis chaque publication."
+
+#: functions.php:141
+msgid "Add a menu"
+msgstr "Ajouter un menu"
+
+#: functions.php:37
+msgid "Footer Menu"
+msgstr "Menu du pied de page"
+
+#: functions.php:36
+msgid "Main Navigation"
+msgstr "Navigation principale"
+
+#: framework/templates/content-post-template.php:16
+msgid "</span>"
+msgstr "</span>"
+
+#: framework/templates/content-post-template.php:14
+msgid "<span itemprop=\"author\">"
+msgstr "<span itemprop=\"author\">"
+
+#: framework/templates/content-post-template.php:14
+msgid "by "
+msgstr "par "
+
+#: framework/templates/content-archive.php:63
+#: framework/templates/content-category.php:65
+#: framework/templates/content-search.php:65
+#: framework/templates/content-tag.php:62 index.php:82
+msgid "READ MORE"
+msgstr "LIRE LA SUITE"
+
+#: framework/templates/content-archive.php:29
+#: framework/templates/content-category.php:31
+#: framework/templates/content-post-template.php:28
+#: framework/templates/content-search.php:31
+#: framework/templates/content-tag.php:28 index.php:45
+msgid "% Comments"
+msgstr "% commentaires"
+
+#: framework/templates/content-archive.php:29
+#: framework/templates/content-category.php:31
+#: framework/templates/content-post-template.php:28
+#: framework/templates/content-search.php:31
+#: framework/templates/content-tag.php:28 index.php:45
+msgid "1 Comment"
+msgstr "1 commentaire"
+
+#: framework/templates/content-archive.php:24
+#: framework/templates/content-category.php:26
+#: framework/templates/content-search.php:26
+#: framework/templates/content-tag.php:23 index.php:39
+msgid "By "
+msgstr "Par "
+
+#: framework/templates/content-archive.php:14
+#: framework/templates/content-category.php:16
+#: framework/templates/content-search.php:16
+msgid "Read an article about "
+msgstr "Lire un article à propos de "
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: framework/libs/class-tgm-plugin-activation.php:3613
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr "Installation de l’extension %1$s (%2$d/%3$d)"
+
+#: framework/libs/class-tgm-plugin-activation.php:3611
+msgid "All installations have been completed."
+msgstr "Toutes les installations sont terminées."
+
+#. translators: 1: plugin name.
+#: framework/libs/class-tgm-plugin-activation.php:3610
+msgid "%1$s installed successfully."
+msgstr "%1$s a bien été installée."
+
+#. translators: 1: plugin name.
+#: framework/libs/class-tgm-plugin-activation.php:3596
+msgid "The installation of %1$s failed."
+msgstr "L’installation de %1$s a échoué."
+
+#. translators: 1: plugin name, 2: error message.
+#: framework/libs/class-tgm-plugin-activation.php:3594
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr "Une erreur s’est produite lors de l’installation de %1$s : <strong>%2$s</strong>."
+
+#: framework/libs/class-tgm-plugin-activation.php:3608
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr "Le processus d’installation démarre. Celui-ci peut prendre un certain temps sur certains hébergeurs, veuillez patienter."
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: framework/libs/class-tgm-plugin-activation.php:3605
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr "Installation et activation de l’extension %1$s (%2$d/%3$d)"
+
+#: framework/libs/class-tgm-plugin-activation.php:3603
+msgid "All installations and activations have been completed."
+msgstr "Toutes les installations et activations sont terminées."
+
+#. translators: 1: plugin name.
+#: framework/libs/class-tgm-plugin-activation.php:3602
+#: framework/libs/class-tgm-plugin-activation.php:3610
+msgid "Hide Details"
+msgstr "Masquer les détails"
+
+#. translators: 1: plugin name.
+#: framework/libs/class-tgm-plugin-activation.php:3602
+#: framework/libs/class-tgm-plugin-activation.php:3610
+msgid "Show Details"
+msgstr "Afficher les détails"
+
+#. translators: 1: plugin name.
+#: framework/libs/class-tgm-plugin-activation.php:3602
+msgid "%1$s installed and activated successfully."
+msgstr "%1$s a bien été installée et activée."
+
+#: framework/libs/class-tgm-plugin-activation.php:3600
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr "Le processus d’installation et d’activation démarre. Celui-ci peut prendre un certain temps sur certains hébergeurs, veuillez patienter."
+
+#: framework/libs/class-tgm-plugin-activation.php:3251
+msgid "Plugin activation failed."
+msgstr "L’activation de l’extension a échoué."
+
+#: framework/libs/class-tgm-plugin-activation.php:2647
+msgid "Status"
+msgstr "État"
+
+#: framework/libs/class-tgm-plugin-activation.php:2642
+msgid "Type"
+msgstr "Type"
+
+#: framework/libs/class-tgm-plugin-activation.php:2641
+msgid "Source"
+msgstr "Source"
+
+#: framework/libs/class-tgm-plugin-activation.php:2640
+msgid "Plugin"
+msgstr "Extension"
+
+#: framework/libs/class-tgm-plugin-activation.php:2819
+msgid "Activate"
+msgstr "Activer"
+
+#: framework/libs/class-tgm-plugin-activation.php:2810
+msgid "Install"
+msgstr "Installer"
+
+#: framework/libs/class-tgm-plugin-activation.php:2412
+msgid "Installed But Not Activated"
+msgstr "Installée mais non activée"
+
+#: framework/libs/class-tgm-plugin-activation.php:2408
+msgid "Not Installed"
+msgstr "Non installée"
+
+#: framework/libs/class-tgm-plugin-activation.php:2369
+msgid "Recommended"
+msgstr "Recommandée"
+
+#: framework/libs/class-tgm-plugin-activation.php:2366
+msgid "Required"
+msgstr "Nécessaire"
+
+#: framework/libs/class-tgm-plugin-activation.php:2385
+msgid "WordPress Repository"
+msgstr "Dépôt WordPress"
+
+#: framework/libs/class-tgm-plugin-activation.php:2391
+msgid "Pre-Packaged"
+msgstr "Pré-empaquetée"
+
+#: framework/libs/class-tgm-plugin-activation.php:393
+#: framework/libs/class-tgm-plugin-activation.php:920
+#: framework/libs/class-tgm-plugin-activation.php:2626
+#: framework/libs/class-tgm-plugin-activation.php:3673
+msgid "Return to the Dashboard"
+msgstr "Retour au Tableau de bord"
+
+#: framework/libs/class-tgm-plugin-activation.php:402
+msgid "Dismiss this notice"
+msgstr "Ignorer cette notification"
+
+#. translators: 1: dashboard link.
+#: framework/ketchup-functions.php:156
+#: framework/libs/class-tgm-plugin-activation.php:401
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr "Toutes les extensions ont bien été installées et activées. %1$s"
+
+#: framework/ketchup-functions.php:153
+#: framework/libs/class-tgm-plugin-activation.php:395
+#: framework/libs/class-tgm-plugin-activation.php:3045
+msgid "The following plugin was activated successfully:"
+msgstr "L’extension suivante a bien été activée :"
+
+#: framework/ketchup-functions.php:366
+msgid "&raquo; NEXT"
+msgstr "&raquo; SUIVANT"
+
+#: framework/ketchup-functions.php:365
+msgid "&laquo; PREVIOUS"
+msgstr "&laquo; PRÉCÉDENT"
+
+#: framework/ketchup-functions.php:152
+#: framework/libs/class-tgm-plugin-activation.php:394
+#: framework/libs/class-tgm-plugin-activation.php:3252
+msgid "Plugin activated successfully."
+msgstr "L’extension a bien été activée."
+
+#: framework/ketchup-functions.php:151
+#: framework/libs/class-tgm-plugin-activation.php:392
+msgid "Return to Required Plugins Installer"
+msgstr "Retour à l’outil d’installation des extensions nécessaires"
+
+#: framework/ketchup-functions.php:146
+#: framework/libs/class-tgm-plugin-activation.php:387
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] "Commencer l’activation de l’extension"
+msgstr[1] "Commencer l’activation des extensions"
+
+#: framework/ketchup-functions.php:136
+#: framework/libs/class-tgm-plugin-activation.php:377
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] "Commencer l’installation de l’extension"
+msgstr[1] "Commencer l’installation des extensions"
+
+#. translators: 1: plugin name(s).
+#: framework/ketchup-functions.php:106
+#: framework/libs/class-tgm-plugin-activation.php:353
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] "L’extension suivante doit être mise à jour vers sa dernière version afin d’assurer une compatibilité maximale avec ce thème : %1$s."
+msgstr[1] "Les extensions suivantes doivent être mises à jour vers leur dernière version afin d’assurer une compatibilité maximale avec ce thème : %1$s."
+
+#. translators: 1: plugin name(s).
+#: framework/ketchup-functions.php:126
+#: framework/libs/class-tgm-plugin-activation.php:371
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] "L’extension recommandée suivante est actuellement inactive : %1$s."
+msgstr[1] "Les extensions recommandées suivantes sont actuellement inactives : %1$s."
+
+#. translators: 1: plugin name(s).
+#: framework/ketchup-functions.php:121
+#: framework/libs/class-tgm-plugin-activation.php:365
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] "L’extension nécessaire suivante est actuellement inactive : %1$s."
+msgstr[1] "Les extensions nécessaires suivantes sont actuellement inactives : %1$s."
+
+#. translators: 1: plugin name(s).
+#: framework/ketchup-functions.php:96
+#: framework/libs/class-tgm-plugin-activation.php:347
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] "Ce thème recommande l’extension suivante : %1$s."
+msgstr[1] "Ce thème recommande les extensions suivantes : %1$s."
+
+#. translators: 1: plugin name(s).
+#: framework/ketchup-functions.php:91
+#: framework/libs/class-tgm-plugin-activation.php:341
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] "Ce thème nécessite l’extension suivante : %1$s."
+msgstr[1] "Ce thème nécessite les extensions suivantes : %1$s."
+
+#: framework/ketchup-functions.php:90
+#: framework/libs/class-tgm-plugin-activation.php:340
+msgid "Something went wrong with the plugin API."
+msgstr "Une erreur s’est produite avec l’API de l’extension."
+
+#. translators: %s: plugin name.
+#: framework/ketchup-functions.php:89
+#: framework/libs/class-tgm-plugin-activation.php:337
+msgid "Installing Plugin: %s"
+msgstr "Installation de l’extension : %s"
+
+#: framework/ketchup-functions.php:88
+#: framework/libs/class-tgm-plugin-activation.php:335
+msgid "Install Plugins"
+msgstr "Installer des extensions"
+
+#: framework/ketchup-functions.php:87
+#: framework/libs/class-tgm-plugin-activation.php:334
+msgid "Install Required Plugins"
+msgstr "Installer les extensions nécessaires"
+
+#: framework/customizer-files/customizer-general.php:91
+msgid "Add Twitter username with @ in front"
+msgstr "Ajoutez l’identifiant Twitter précédé de @"
+
+#: framework/customizer-files/customizer-general.php:83
+msgid "Yes"
+msgstr "Oui"
+
+#: framework/customizer-files/customizer-general.php:82
+msgid "No"
+msgstr "Non"
+
+#: framework/customizer-files/customizer-general.php:78
+msgid "Disable OpenGraph Tags"
+msgstr "Désactiver les balises OpenGraph"
+
+#: framework/customizer-files/customizer-general.php:66
+msgid "Upload a logo"
+msgstr "Téléverser un logo"
+
+#: framework/customizer-files/customizer-general.php:8
+msgid "General Settings for this theme."
+msgstr "Réglages généraux de ce thème."
+
+#: framework/customizer-files/already-defined.php:14
+msgid "Home meta description"
+msgstr "Méta-description de la page d’accueil"
+
+#: footer.php:35
+msgid "&copy;"
+msgstr "&copy;"
+
+#: category.php:8
+msgid ""
+"You are viewing posts in:\n"
+"        "
+msgstr ""
+"Vous consultez les publications dans :\n"
+"        "
+
+#: category.php:7
+msgid "You are viewing posts in: "
+msgstr "Vous consultez les publications dans : "
+
+#: archive.php:22 category.php:12 search.php:12 tag.php:11
+msgid "   Page:\n"
+msgstr "   Page :\n"
+
+#: archive.php:11 archive.php:15
+msgid "Archive for "
+msgstr "Archive pour "
+
+#: archive.php:8 archive.php:9 archive.php:12 archive.php:16
+msgid "Archive for: "
+msgstr "Archive pour : "
+
+#: framework/templates/content-page-template.php:38
+#: framework/templates/content-post-template.php:53
+msgid "Pages:"
+msgstr "Pages :"
+
+#: framework/templates/content-archive.php:28
+#: framework/templates/content-category.php:30
+#: framework/templates/content-post-template.php:27
+#: framework/templates/content-search.php:30
+#: framework/templates/content-tag.php:27 index.php:44
+msgid "No comments"
+msgstr "Aucun commentaire"
+
+#: framework/customizer-files/customizer-general.php:53
+msgid "Upload a favicon"
+msgstr "Téléverser un favicon"
+
+#: framework/customizer-files/customizer-general.php:7
+msgid "General Settings"
+msgstr "Réglages généraux"
+
+#: framework/ketchup-functions.php:265
+msgid "Page %s"
+msgstr "Page %s"
+
+#: functions.php:253
+msgid "Sidebar"
+msgstr "Colonne latérale"
+
+#: footer.php:35
+msgid "Restaurante Theme"
+msgstr "Thème Restaurante"
+
+#: comments.php:46
+msgid "Comments are closed."
+msgstr "Les commentaires sont fermés."
+
+#: comments.php:22 comments.php:41
+msgid "Newer Comments &rarr;"
+msgstr "Commentaires plus récents &rarr;"
+
+#: comments.php:21 comments.php:40
+msgid "&larr; Older Comments"
+msgstr "&larr; Commentaires plus anciens"
+
+#: comments.php:20 comments.php:39
+msgid "Comment navigation"
+msgstr "Navigation des commentaires"
+
+#: comments.php:13
+msgid "One comment on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s comments on &ldquo;%2$s&rdquo;"
+msgstr[0] "Un commentaire sur &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s commentaires sur &ldquo;%2$s&rdquo;"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://ayecode.io/"
+msgstr "https://ayecode.io/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "AyeCode Ltd"
+msgstr "AyeCode Ltd"
+
+#. Theme URI of the theme
+#: style.css footer.php:35
+#, gp-priority: low
+msgid "https://wpgeodirectory.com/"
+msgstr "https://wpgeodirectory.com/"
